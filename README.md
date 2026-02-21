@@ -79,6 +79,8 @@ When I’m not coding, you’ll find me learning new frameworks, freelancing on 
 - Built data dashboards and predictive models for small startups.  
 - Worked with international clients on automation and analytics tools.  
 - Mentored students remotely on Git, Python, and basic web development.
+
+- 
 **💻 Freelance Developer** | *Remote — Fiverr, Upwork, and Turing (2023–Present)*  
 - Designed and deployed responsive web apps using React, Node.js, and Flask.  
 - Built data dashboards and predictive models for small startups.  
